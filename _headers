@@ -1,2 +1,6 @@
 /*
   X-Robots-Tag: noindex, nofollow
+
+/mb.html
+  X-Robots-Tag: noindex, nofollow
+  Content-Security-Policy: frame-ancestors 'self' https://dakmil-cong-viec.vercel.app https://dakmil-cong-viec-*.vercel.app https://*.bch18.vercel.app
